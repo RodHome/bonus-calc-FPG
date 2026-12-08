@@ -126,7 +126,7 @@
         <!-- ① 本薪 -->
         <div class="form-group">
           <label for="baseSalary">① 本薪（元）</label>
-          <input type="number" id="baseSalary" value="62890" min="0" step="1" oninput="calculate()">
+          <input type="number" id="baseSalary" value="" min="0" step="1" oninput="calculate()">
           <small>月本薪金額</small>
         </div>
 
@@ -691,7 +691,7 @@ function resetLeave() {
 }
 
 function resetAll() {
-  document.getElementById('baseSalary').value = 62890;
+  document.getElementById('baseSalary').value ="" ;
   document.querySelector('input[name="stdMode"][value="eps"]').checked = true;
   document.getElementById('avgEps').value = 1.6;
   document.getElementById('manualStdMonths').value = 3.0;
